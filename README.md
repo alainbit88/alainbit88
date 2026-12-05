@@ -16,3 +16,17 @@ Desde julio de 2025 trabajo como Técnico de Software Móvil en **FALCONTECH**, 
 - Venta de accesorios
 
 **Marcas con las que trabajo:** Samsung · Apple · Xiaomi · Motorola · Tecno
+
+## Trayectoria
+
+| Período | Puesto | Organización |
+| --- | --- | --- |
+| Jul 2025 — hoy | Técnico de Software Móvil | FALCONTECH, La Habana |
+| Jul 2020 — Jul 2025 | Administrador de red | Banco Exterior de Cuba |
+| May 2017 — Jul 2020 | Administrador SWIFT | Banco Exterior de Cuba |
+| Ene 2015 — May 2017 | CIO/CTO | Banco Exterior de Cuba |
+| Jul 2013 — Ene 2015 | Especialista en Hardware y Administrador SWIFT | Banco Exterior de Cuba |
+| Jul 2012 — Jun 2013 | CIO/CTO | Dirección Provincial de Justicia, La Habana |
+| Abr 2011 — Jun 2012 | Administrador de red | Dirección Provincial de Justicia, La Habana |
+
+**Formación:** Licenciado en Pedagogía, especialidad Informática (2013) — Universidad de Ciencias Pedagógicas Héctor Alfredo Pineda Zaldívar, La Habana.
