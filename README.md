@@ -30,3 +30,17 @@ Desde julio de 2025 trabajo como Técnico de Software Móvil en **FALCONTECH**, 
 | Abr 2011 — Jun 2012 | Administrador de red | Dirección Provincial de Justicia, La Habana |
 
 **Formación:** Licenciado en Pedagogía, especialidad Informática (2013) — Universidad de Ciencias Pedagógicas Héctor Alfredo Pineda Zaldívar, La Habana.
+
+## Herramientas
+
+- **Móvil:** Odin · UnlockTool · Chimera · 3uTools · ADB/Fastboot · Global Unlocker · General Unlocker
+- **Redes y servidores:** pfSense · Squid · Postfix · Docker · Proxmox · ESXi · CheckMK · n8n
+- **Bases de datos:** SQL Server · MySQL · PostgreSQL · MongoDB
+
+## Mis currículos
+
+Mi currículo en tres versiones interactivas (en español):
+
+- [Currículum GTA 6](https://alainbit88.github.io/curriculum-gta-6/)
+- [Currículum Red Dead Redemption 2](https://alainbit88.github.io/curriculum-red-dead-redemption-2/)
+- [Currículum Cyberpunk](https://alainbit88.github.io/curriculum-cyberpunk/)
