@@ -1,4 +1,4 @@
-# Hola, soy Alain Quintero Garcia (Alain Bit)
+# Hola, soy Alain Quintero García (Alain Bit)
 
 **Técnico de Software Móvil** en FALCONTECH · La Habana, Cuba
 
